@@ -1,0 +1,5 @@
+name: "unlocked_browser"
+title: "Unblocked Browser - Authorization-First Automation"
+description: "Run polite, authorization-first browser and HTTP automation with Playwright Chromium or a standard-library fetcher, with human handoff for CAPTCHA and security checks."
+category: "Work and knowledge"
+include_in_prompt: true
